@@ -1,0 +1,6 @@
+{
+  "name": "Sequence Sage: LSTM Visualizer",
+  "description": "An interactive educational platform exploring Long Short-Term Memory (LSTM) neural networks through live visualizations of sequence prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
